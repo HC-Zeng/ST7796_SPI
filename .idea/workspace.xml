@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CMakeRunConfigurationManager" shouldGenerate="true" shouldDeleteObsolete="true">
+    <generated>
+      <config projectName="ST7796_SPI" targetName="ST7796_SPI.elf" />
+    </generated>
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" CONFIG_NAME="Debug" ENABLED="true" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9ae3232c-c58a-4de8-91b1-f172f1ffc697" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Core/Src/main.c" beforeDir="false" afterPath="$PROJECT_DIR$/Core/Src/main.c" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.bin" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.elf" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.elf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.hex" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.hex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.map" beforeDir="false" afterPath="$PROJECT_DIR$/cmake-build-debug/ST7796_SPI.map" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectId" id="2zdZGU5genPvjTZiFqQVh17kYyo" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.OpenProjectViewOnStart" value="true" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="RunOnceActivity.cidr.known.project.marker" value="true" />
+    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="cf.first.check.clang-format" value="false" />
+    <property name="cidr.known.project.marker" value="true" />
+    <property name="cmake.loaded.for.project" value="true" />
+    <property name="settings.editor.selected.configurable" value="preferences.lookFeel" />
+  </component>
+  <component name="RunManager" selected="OpenOCD Download &amp; Run.OCD ST7796_SPI">
+    <configuration name="ST7796_SPI.elf" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="ST7796_SPI" TARGET_NAME="ST7796_SPI.elf" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="ST7796_SPI" RUN_TARGET_NAME="ST7796_SPI.elf">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="GradleAppRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" PASS_PARENT_ENVS_2="true">
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.gradle.execution.GradleNativeBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake Application.ST7796_SPI.elf" />
+      <item itemvalue="OpenOCD Download &amp; Run.OCD ST7796_SPI" />
+    </list>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9ae3232c-c58a-4de8-91b1-f172f1ffc697" name="Default Changelist" comment="" />
+      <created>1752062815116</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752062815116</updated>
+      <workItem from="1752062868844" duration="8824000" />
+      <workItem from="1752151684642" duration="1692000" />
+      <workItem from="1752153399093" duration="10885000" />
+      <workItem from="1752239399687" duration="41000" />
+      <workItem from="1755088119480" duration="9137000" />
+      <workItem from="1755352894565" duration="1586000" />
+      <workItem from="1755437644485" duration="36583000" />
+      <workItem from="1756378455688" duration="8677000" />
+      <workItem from="1756604403871" duration="15175000" />
+      <workItem from="1756806182838" duration="8072000" />
+      <workItem from="1756990523538" duration="4978000" />
+      <workItem from="1757165868559" duration="2995000" />
+      <workItem from="1757171213048" duration="91000" />
+      <workItem from="1757812990231" duration="2661000" />
+      <workItem from="1757840125541" duration="2892000" />
+      <workItem from="1757852706148" duration="612000" />
+      <workItem from="1757860402209" duration="1577000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
